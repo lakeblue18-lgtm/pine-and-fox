@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lakeblue18-lgtm.github.io/pine-and-fox/sitemap.xml

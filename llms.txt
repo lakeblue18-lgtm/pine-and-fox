@@ -1,0 +1,44 @@
+# Pine&Fox 540 Printable Flashcards
+
+> Pine&Fox makes printable flashcard sets for children and beginner learners. Each set has 540 everyday words in 10 themed units of 54 cards. Every card pairs a warm colored-pencil family-life illustration with the word. There are eight language editions. Each edition is a digital download (ZIP of PDFs) that buyers print and cut themselves; no physical cards are shipped.
+
+## Key facts
+
+- 540 cards per edition, 10 units of 54 cards.
+- Four layouts: 4, 6, 9 and 18 cards per page.
+- Two paper formats: US Letter and A4.
+- Each unit is a separate PDF; a one-page Quick-Start Print Guide is included.
+- License: single-household or single-classroom printable use.
+- The listings do not mention audio files.
+- Store: https://lakebliss.gumroad.com/
+- Price: $19 (USD) per edition.
+
+## Editions
+
+- [Japanese-English Printable Flashcards for Kids | 540 Everyday Words (10 Units, 4 Sizes PDF)](https://lakebliss.gumroad.com/l/japanese-english-540-flashcards): Japanese (hiragana and katakana) + American English. Each card shows natural Japanese kana (hiragana and katakana) with American English. The illustrations include Japanese everyday details such as horizontal chopsticks, commuter trains, right-hand-drive cars and 100V outlets.
+- [Korean-English Printable Flashcards for Kids | 540 Everyday Words (10 Units, 4 Sizes PDF)](https://lakebliss.gumroad.com/l/korean-english-540-flashcards): Korean (Hangul) + American English. Each card shows standard Korean Hangul with American English. The illustrations include Korean everyday details such as the vertical metal spoon and chopsticks (수저), Korean rice bowls and 220V outlets.
+- [Vietnamese-English Printable Flashcards for Kids | 540 Words (North & South, 10 Units PDF)](https://lakebliss.gumroad.com/l/vietnamese-english-540-flashcards): Vietnamese + American English. Each card shows Vietnamese with American English. When an everyday word differs by region, the Northern (Hanoi) and Southern (Saigon) terms appear side by side on the same card, for example Cái bát · Cái chén and Bắp · Ngô.
+- [Printable English Picture Flashcards for Kids | 540 Everyday Words (10 Units, 4 Sizes PDF)](https://lakebliss.gumroad.com/l/english-540-picture-flashcards): American English only. Each card shows a colored-pencil family scene with clear, bold American English print, so the word appears in a real-life setting. The listing describes these cards for toddlers, preschoolers, ESL/ELL learners and early readers.
+- [Simplified Chinese-English Flashcards (No Pinyin) | 540 Words (10 Units, 4 Sizes PDF)](https://lakebliss.gumroad.com/l/simplified-chinese-english-no-pinyin-540-flashcards): Simplified Chinese + American English, no Pinyin. Each card shows bold, extra-large Simplified Chinese characters with American English and no Pinyin above the characters. The listing describes it for overseas Chinese heritage families, Mandarin immersion schools and Montessori or charter bilingual classrooms.
+- [Mandarin Chinese Flashcards for Beginners (Easy-Read Phonetics) | 540 Words (10 Units PDF)](https://lakebliss.gumroad.com/l/simplified-chinese-easy-phonetics-540-flashcards): Simplified Chinese + Easy-Read English phonetics + American English. Each card adds English-friendly pronunciation cues above the Chinese word, for example CHAOW - SHIH for 超市 (supermarket), SHEE - GWAH for 西瓜 (watermelon) and KAI - SHEEN for 开心 (happy), together with bold Simplified characters and American English. The listing describes it for English-speaking parents, homeschoolers and beginner learners.
+- [Traditional Chinese + Zhuyin (Bopomofo) Flashcards | 540 Words (10 Units, 4 Sizes PDF)](https://lakebliss.gumroad.com/l/traditional-chinese-zhuyin-english-540-flashcards): Traditional Chinese + Zhuyin (Bopomofo) + American English. Each card uses standard Taiwan Ministry of Education character forms with vertical Zhuyin (Bopomofo, ㄅㄆㄇㄈ) on the right side, and everyday Taiwanese terms such as 捷運 (MRT/subway), 溜滑梯 (slide) and 白飯 (cooked rice), with American English. The listing describes it for overseas Taiwanese heritage families, weekend Chinese schools and bilingual classrooms.
+- [Traditional Chinese-English Flashcards (Taiwan & HK Terms) | 540 Words (10 Units PDF)](https://lakebliss.gumroad.com/l/traditional-chinese-english-no-zhuyin-540-flashcards): Traditional Chinese + American English, no Pinyin or Zhuyin. Each card shows bold Traditional characters with American English and no Pinyin or Zhuyin. Where everyday Taiwan and Hong Kong words differ, both appear side by side, for example 捷運 · 地鐵 (subway), 計程車 · 的士 (taxi), 公車 · 巴士 (bus) and 草莓 · 士多啤梨 (strawberry). The listing says one set can serve both Cantonese-speaking and Mandarin-speaking families.
+
+## The 10 units
+
+1. At the Supermarket
+2. Travel & Transit
+3. Around Our Home
+4. At the Park
+5. In the Kitchen
+6. Animals & Wildlife
+7. School, Art, Music & Science
+8. My Body, Feelings & Checkup
+9. Seasons, Weather & Clothing
+10. Core Verbs, Opposites & Positions
+
+## Pages
+
+- [Pine&Fox product overview](https://lakeblue18-lgtm.github.io/pine-and-fox/): all eight editions, formats, units, printing and FAQ.
+- [Teaching a child to read Chinese characters when you don't read Pinyin](https://lakeblue18-lgtm.github.io/pine-and-fox/guides/mandarin-flashcards-without-pinyin.html): guide for parents who don't read Pinyin, and how the four Chinese-English editions differ.
+- [Using everyday-theme picture flashcards for bilingual vocabulary at home](https://lakeblue18-lgtm.github.io/pine-and-fox/guides/bilingual-everyday-flashcards.html): guide to choosing words and editions, daily routines and printing tips.
